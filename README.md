@@ -78,4 +78,4 @@ building on earlier questions about learning, planning, and decision making.
 ## ⌁ Contact
 
 [Email](mailto:haneol.kijm@gmail.com) ·
-[X](https://x.com/haneol_kijm)
+[X](https://x.com/kimhaneol_)
